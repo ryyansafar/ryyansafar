@@ -70,7 +70,7 @@
 
 | Repo | Stars | About |
 |---|---|---|
-| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 119 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
+| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 120 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
 | [tokenbar](https://github.com/ryyansafar/tokenbar) | 4 | macOS menu bar utility that monitors token usage and spend across every AI coding tool run |
 | [help-me-survive-college](https://github.com/ryyansafar/help-me-survive-college) | 3 | a small grade calculator to see how much marks we need to pass and for each specific grade |
 
@@ -78,18 +78,18 @@
 
 | Repo | Last push | About |
 |---|---|---|
-| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 2026-11-23 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
+| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 2026-12-25 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
+| [homebrew-macmonitor](https://github.com/ryyansafar/homebrew-macmonitor) | 2026-12-25 | Homebrew tap for MacMonitor — brew tap ryyansafar/macmonitor |
+| [lumencast](https://github.com/ryyansafar/lumencast) | 2026-12-18 | Open-source projection mapping for macOS, Windows and Linux |
 | [malayalam-notch](https://github.com/ryyansafar/malayalam-notch) | 2026-11-22 | Malayalam Notch: a native macOS helper that lives in the MacBook notch. Malayalam voice no |
-| [brightloop-subscription-management](https://github.com/ryyansafar/brightloop-subscription-management) | 2026-10-31 | Odoo x Make-A-Ton 9.0 Kochi Hackathon 2026 - Subscription Management System |
-| [lightlink](https://github.com/ryyansafar/lightlink) | 2026-10-25 | - |
 
 **Most active, last 90 days**
 
 | Repo | Commits | About |
 |---|---|---|
-| [brightloop-subscription-management](https://github.com/ryyansafar/brightloop-subscription-management) | 49 | Odoo x Make-A-Ton 9.0 Kochi Hackathon 2026 - Subscription Management System |
+| [lumencast](https://github.com/ryyansafar/lumencast) | 100 | Open-source projection mapping for macOS, Windows and Linux |
 | [malayalam-notch](https://github.com/ryyansafar/malayalam-notch) | 43 | Malayalam Notch: a native macOS helper that lives in the MacBook notch. Malayalam voice no |
-| [lightlink](https://github.com/ryyansafar/lightlink) | 24 | - |
+| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 16 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
 
 _Auto-generated daily from the GitHub API._
 
