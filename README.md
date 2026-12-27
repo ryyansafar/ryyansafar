@@ -78,8 +78,8 @@
 
 | Repo | Last push | About |
 |---|---|---|
-| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 2026-12-25 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
-| [homebrew-macmonitor](https://github.com/ryyansafar/homebrew-macmonitor) | 2026-12-25 | Homebrew tap for MacMonitor — brew tap ryyansafar/macmonitor |
+| [homebrew-macmonitor](https://github.com/ryyansafar/homebrew-macmonitor) | 2026-12-26 | Homebrew tap for MacMonitor — brew tap ryyansafar/macmonitor |
+| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 2026-12-26 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
 | [lumencast](https://github.com/ryyansafar/lumencast) | 2026-12-18 | Open-source projection mapping for macOS, Windows and Linux |
 | [malayalam-notch](https://github.com/ryyansafar/malayalam-notch) | 2026-11-22 | Malayalam Notch: a native macOS helper that lives in the MacBook notch. Malayalam voice no |
 
@@ -89,7 +89,7 @@
 |---|---|---|
 | [lumencast](https://github.com/ryyansafar/lumencast) | 100 | Open-source projection mapping for macOS, Windows and Linux |
 | [malayalam-notch](https://github.com/ryyansafar/malayalam-notch) | 43 | Malayalam Notch: a native macOS helper that lives in the MacBook notch. Malayalam voice no |
-| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 16 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
+| [MacMonitor](https://github.com/ryyansafar/MacMonitor) | 17 | Real-time Apple Silicon system monitor — menu bar app + desktop widget for macOS |
 
 _Auto-generated daily from the GitHub API._
 
